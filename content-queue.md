@@ -219,7 +219,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 166 | P1 | `partition-lawsuit-massachusetts.html` | partition lawsuit Massachusetts | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 167 | P2 | `heirs-cant-agree-sell-house-michigan.html` | heirs can't agree sell house Michigan | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 168 | P1 | `sell-co-owned-house-michigan.html` | one owner sell jointly owned house Michigan | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 169 | P1 | `partition-lawsuit-michigan.html` | partition lawsuit Michigan | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 169 | P1 | `partition-lawsuit-michigan.html` | partition lawsuit Michigan | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 170 | P2 | `heirs-cant-agree-sell-house-minnesota.html` | heirs can't agree sell house Minnesota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 171 | P2 | `sell-inherited-house-minnesota.html` | sell inherited house Minnesota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 172 | P1 | `sell-co-owned-house-minnesota.html` | one owner sell jointly owned house Minnesota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
