@@ -231,7 +231,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 178 | P2 | `heirs-cant-agree-sell-house-missouri.html` | heirs can't agree sell house Missouri | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 179 | P2 | `sell-inherited-house-missouri.html` | sell inherited house Missouri | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 180 | P1 | `sell-co-owned-house-missouri.html` | one owner sell jointly owned house Missouri | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 181 | P1 | `partition-lawsuit-missouri.html` | partition lawsuit Missouri | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 181 | P1 | `partition-lawsuit-missouri.html` | partition lawsuit Missouri | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 182 | P2 | `sell-house-while-in-jail-montana.html` | sell house while in jail Montana | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 183 | P2 | `heirs-cant-agree-sell-house-montana.html` | heirs can't agree sell house Montana | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 184 | P2 | `sell-inherited-house-montana.html` | sell inherited house Montana | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
