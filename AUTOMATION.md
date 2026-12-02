@@ -105,3 +105,11 @@ Google treats pages that repeat the same text with a different place name swappe
 
 ## Jail / prison video (added 2026-11-09)
 Every new jail, prison or incarcerated-owner guide (the ones that get the `incarcerated-owner` specialist callout) must include the jail explainer video right after the `pp-specialist` callout: copy the whole `<figure class="pp-video">…</figure>` block and the `VideoObject` JSON-LD script from `blog/sell-house-while-in-jail-texas.html` exactly (video `/video/selling-house-from-jail-captioned.mp4`, captions burned in; poster `/video/selling-house-from-jail.jpg`). No `<track>` and no transcript dropdown. Do not re-encode or rename the video files.
+
+
+## Request indexing after every change (added 2026-12-01, owner rule)
+Whenever a page is rewritten or meaningfully edited by hand (not the routine daily engine pages, which Google indexes the same day from the sitemap), the assistant requests indexing itself. Never hand this step to the owner.
+- After the change is live, re-submit `sitemap.xml` to GSC, then open Google Search Console in the owner's Chrome (property `https://pagesofpurposellc.com/`), paste each changed URL into the "Inspect any URL" box, click **Request indexing**, and wait for the "Indexing requested" confirmation. Include the homepage if it changed.
+- There is a daily limit of roughly 10 requests. If more pages changed, do the highest-traffic ones first and finish the rest the next day.
+- For a new daily page, inspect it first; request indexing only if it is not on Google yet.
+- Report which URLs were requested in the run summary.
