@@ -245,7 +245,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 192 | P2 | `heirs-cant-agree-sell-house-nevada.html` | heirs can't agree sell house Nevada | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 193 | P2 | `sell-inherited-house-nevada.html` | sell inherited house Nevada | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 194 | P1 | `sell-co-owned-house-nevada.html` | one owner sell jointly owned house Nevada | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 195 | P1 | `partition-lawsuit-nevada.html` | partition lawsuit Nevada | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 195 | P1 | `partition-lawsuit-nevada.html` | partition lawsuit Nevada | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 196 | P2 | `sell-house-while-in-jail-new-hampshire.html` | sell house while in jail New Hampshire | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 197 | P2 | `heirs-cant-agree-sell-house-new-hampshire.html` | heirs can't agree sell house New Hampshire | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 198 | P2 | `sell-inherited-house-new-hampshire.html` | sell inherited house New Hampshire | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
