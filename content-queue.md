@@ -253,7 +253,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 200 | P1 | `partition-lawsuit-new-hampshire.html` | partition lawsuit New Hampshire | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 201 | P2 | `heirs-cant-agree-sell-house-new-jersey.html` | heirs can't agree sell house New Jersey | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 202 | P2 | `sell-inherited-house-new-jersey.html` | sell inherited house New Jersey | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 203 | P1 | `sell-co-owned-house-new-jersey.html` | one owner sell jointly owned house New Jersey | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 203 | P1 | `sell-co-owned-house-new-jersey.html` | one owner sell jointly owned house New Jersey | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 204 | P1 | `partition-lawsuit-new-jersey.html` | partition lawsuit New Jersey | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 205 | P2 | `sell-house-while-in-jail-new-mexico.html` | sell house while in jail New Mexico | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 206 | P2 | `heirs-cant-agree-sell-house-new-mexico.html` | heirs can't agree sell house New Mexico | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
