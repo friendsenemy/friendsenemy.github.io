@@ -263,7 +263,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 210 | P2 | `heirs-cant-agree-sell-house-new-york.html` | heirs can't agree sell house New York | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 211 | P2 | `sell-inherited-house-new-york.html` | sell inherited house New York | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 212 | P1 | `sell-co-owned-house-new-york.html` | one owner sell jointly owned house New York | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 213 | P1 | `partition-lawsuit-new-york.html` | partition lawsuit New York | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 213 | P1 | `partition-lawsuit-new-york.html` | partition lawsuit New York | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 214 | P1 | `partition-lawsuit-north-carolina.html` | partition lawsuit North Carolina | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 215 | P2 | `sell-house-while-in-jail-north-dakota.html` | sell house while in jail North Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 216 | P2 | `heirs-cant-agree-sell-house-north-dakota.html` | heirs can't agree sell house North Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
