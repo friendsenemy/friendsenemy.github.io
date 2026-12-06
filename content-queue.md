@@ -328,3 +328,110 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 270 | P2 | `sell-inherited-house-wisconsin.html` | sell inherited house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 271 | P1 | `sell-co-owned-house-wisconsin.html` | one owner sell jointly owned house Wisconsin | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 272 | P1 | `partition-lawsuit-wisconsin.html` | partition lawsuit Wisconsin | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+
+## Queue #3 — divorce and foreclosure by state
+
+Built 2026-12-05 at the owner's request, to run after queue #2. Leads so far have all been co-owner cases; these two topics are where state coverage is thinnest (divorce had 5 statewide guides, foreclosure 1). One row per state × topic, largest states first. A state is left out only where a statewide guide already exists: Maryland for both topics, and California, Florida, Ohio and Texas for divorce. Where only a city guide exists (foreclosure in Phoenix, Columbus, Dallas, Miami and Charlotte; divorce in Charlotte and Portland), the state still gets a statewide guide, which must cover statewide law and link to the city guide.
+
+Notes for these rows:
+- Divorce guides get the `divorce` specialist callout. Foreclosure guides get no specialist callout (see AUTOMATION.md).
+- Each guide must be about that state's own law: for divorce, community property or equitable distribution, who must sign, and how a court orders a sale; for foreclosure, judicial or non-judicial process, notice periods, redemption rights and realistic timelines, each tied to the state's statute.
+- Link every legal claim's first mention to the official statute or court page where one exists.
+- All other rules in AUTOMATION.md apply, including the same-state links, the "People also ask" questions and the duplicate check.
+
+| # | Pri | Target page (slug under `blog/`) | Primary query | GSC signal | Match pillar | Status |
+|---|---|---|---|---|---|---|
+| 278 | P2 | `sell-house-before-foreclosure-california.html` | sell house before foreclosure California | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 279 | P2 | `sell-house-before-foreclosure-texas.html` | sell house before foreclosure Texas | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 280 | P2 | `sell-house-before-foreclosure-florida.html` | sell house before foreclosure Florida | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 281 | P2 | `sell-house-during-divorce-new-york.html` | sell house during divorce New York | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 282 | P2 | `sell-house-before-foreclosure-new-york.html` | sell house before foreclosure New York | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 283 | P2 | `sell-house-during-divorce-pennsylvania.html` | sell house during divorce Pennsylvania | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 284 | P2 | `sell-house-before-foreclosure-pennsylvania.html` | sell house before foreclosure Pennsylvania | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 285 | P2 | `sell-house-during-divorce-illinois.html` | sell house during divorce Illinois | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 286 | P2 | `sell-house-before-foreclosure-illinois.html` | sell house before foreclosure Illinois | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 287 | P2 | `sell-house-during-divorce-georgia.html` | sell house during divorce Georgia | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 288 | P2 | `sell-house-before-foreclosure-georgia.html` | sell house before foreclosure Georgia | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 289 | P2 | `sell-house-during-divorce-north-carolina.html` | sell house during divorce North Carolina | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 290 | P2 | `sell-house-before-foreclosure-north-carolina.html` | sell house before foreclosure North Carolina | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 291 | P2 | `sell-house-during-divorce-michigan.html` | sell house during divorce Michigan | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 292 | P2 | `sell-house-before-foreclosure-michigan.html` | sell house before foreclosure Michigan | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 293 | P2 | `sell-house-during-divorce-new-jersey.html` | sell house during divorce New Jersey | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 294 | P2 | `sell-house-before-foreclosure-new-jersey.html` | sell house before foreclosure New Jersey | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 295 | P2 | `sell-house-during-divorce-virginia.html` | sell house during divorce Virginia | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 296 | P2 | `sell-house-before-foreclosure-virginia.html` | sell house before foreclosure Virginia | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 297 | P2 | `sell-house-during-divorce-washington.html` | sell house during divorce Washington | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 298 | P2 | `sell-house-before-foreclosure-washington.html` | sell house before foreclosure Washington | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 299 | P2 | `sell-house-during-divorce-arizona.html` | sell house during divorce Arizona | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 300 | P2 | `sell-house-during-divorce-tennessee.html` | sell house during divorce Tennessee | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 301 | P2 | `sell-house-before-foreclosure-tennessee.html` | sell house before foreclosure Tennessee | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 302 | P2 | `sell-house-during-divorce-massachusetts.html` | sell house during divorce Massachusetts | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 303 | P2 | `sell-house-before-foreclosure-massachusetts.html` | sell house before foreclosure Massachusetts | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 304 | P2 | `sell-house-during-divorce-indiana.html` | sell house during divorce Indiana | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 305 | P2 | `sell-house-before-foreclosure-indiana.html` | sell house before foreclosure Indiana | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 306 | P2 | `sell-house-during-divorce-missouri.html` | sell house during divorce Missouri | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 307 | P2 | `sell-house-before-foreclosure-missouri.html` | sell house before foreclosure Missouri | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 308 | P2 | `sell-house-during-divorce-colorado.html` | sell house during divorce Colorado | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 309 | P2 | `sell-house-before-foreclosure-colorado.html` | sell house before foreclosure Colorado | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 310 | P2 | `sell-house-during-divorce-wisconsin.html` | sell house during divorce Wisconsin | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 311 | P2 | `sell-house-before-foreclosure-wisconsin.html` | sell house before foreclosure Wisconsin | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 312 | P2 | `sell-house-during-divorce-minnesota.html` | sell house during divorce Minnesota | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 313 | P2 | `sell-house-before-foreclosure-minnesota.html` | sell house before foreclosure Minnesota | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 314 | P2 | `sell-house-during-divorce-south-carolina.html` | sell house during divorce South Carolina | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 315 | P2 | `sell-house-before-foreclosure-south-carolina.html` | sell house before foreclosure South Carolina | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 316 | P2 | `sell-house-during-divorce-alabama.html` | sell house during divorce Alabama | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 317 | P2 | `sell-house-before-foreclosure-alabama.html` | sell house before foreclosure Alabama | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 318 | P2 | `sell-house-during-divorce-louisiana.html` | sell house during divorce Louisiana | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 319 | P2 | `sell-house-before-foreclosure-louisiana.html` | sell house before foreclosure Louisiana | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 320 | P2 | `sell-house-during-divorce-kentucky.html` | sell house during divorce Kentucky | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 321 | P2 | `sell-house-before-foreclosure-kentucky.html` | sell house before foreclosure Kentucky | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 322 | P2 | `sell-house-during-divorce-oregon.html` | sell house during divorce Oregon | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 323 | P2 | `sell-house-before-foreclosure-oregon.html` | sell house before foreclosure Oregon | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 324 | P2 | `sell-house-during-divorce-oklahoma.html` | sell house during divorce Oklahoma | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 325 | P2 | `sell-house-before-foreclosure-oklahoma.html` | sell house before foreclosure Oklahoma | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 326 | P2 | `sell-house-during-divorce-connecticut.html` | sell house during divorce Connecticut | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 327 | P2 | `sell-house-before-foreclosure-connecticut.html` | sell house before foreclosure Connecticut | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 328 | P2 | `sell-house-during-divorce-utah.html` | sell house during divorce Utah | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 329 | P2 | `sell-house-before-foreclosure-utah.html` | sell house before foreclosure Utah | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 330 | P2 | `sell-house-during-divorce-iowa.html` | sell house during divorce Iowa | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 331 | P2 | `sell-house-before-foreclosure-iowa.html` | sell house before foreclosure Iowa | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 332 | P2 | `sell-house-during-divorce-nevada.html` | sell house during divorce Nevada | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 333 | P2 | `sell-house-before-foreclosure-nevada.html` | sell house before foreclosure Nevada | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 334 | P2 | `sell-house-during-divorce-arkansas.html` | sell house during divorce Arkansas | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 335 | P2 | `sell-house-before-foreclosure-arkansas.html` | sell house before foreclosure Arkansas | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 336 | P2 | `sell-house-during-divorce-kansas.html` | sell house during divorce Kansas | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 337 | P2 | `sell-house-before-foreclosure-kansas.html` | sell house before foreclosure Kansas | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 338 | P2 | `sell-house-during-divorce-mississippi.html` | sell house during divorce Mississippi | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 339 | P2 | `sell-house-before-foreclosure-mississippi.html` | sell house before foreclosure Mississippi | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 340 | P2 | `sell-house-during-divorce-new-mexico.html` | sell house during divorce New Mexico | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 341 | P2 | `sell-house-before-foreclosure-new-mexico.html` | sell house before foreclosure New Mexico | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 342 | P2 | `sell-house-during-divorce-nebraska.html` | sell house during divorce Nebraska | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 343 | P2 | `sell-house-before-foreclosure-nebraska.html` | sell house before foreclosure Nebraska | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 344 | P2 | `sell-house-during-divorce-idaho.html` | sell house during divorce Idaho | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 345 | P2 | `sell-house-before-foreclosure-idaho.html` | sell house before foreclosure Idaho | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 346 | P2 | `sell-house-during-divorce-west-virginia.html` | sell house during divorce West Virginia | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 347 | P2 | `sell-house-before-foreclosure-west-virginia.html` | sell house before foreclosure West Virginia | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 348 | P2 | `sell-house-during-divorce-hawaii.html` | sell house during divorce Hawaii | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 349 | P2 | `sell-house-before-foreclosure-hawaii.html` | sell house before foreclosure Hawaii | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 350 | P2 | `sell-house-during-divorce-new-hampshire.html` | sell house during divorce New Hampshire | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 351 | P2 | `sell-house-before-foreclosure-new-hampshire.html` | sell house before foreclosure New Hampshire | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 352 | P2 | `sell-house-during-divorce-maine.html` | sell house during divorce Maine | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 353 | P2 | `sell-house-before-foreclosure-maine.html` | sell house before foreclosure Maine | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 354 | P2 | `sell-house-during-divorce-montana.html` | sell house during divorce Montana | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 355 | P2 | `sell-house-before-foreclosure-montana.html` | sell house before foreclosure Montana | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 356 | P2 | `sell-house-during-divorce-rhode-island.html` | sell house during divorce Rhode Island | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 357 | P2 | `sell-house-before-foreclosure-rhode-island.html` | sell house before foreclosure Rhode Island | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 358 | P2 | `sell-house-during-divorce-delaware.html` | sell house during divorce Delaware | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 359 | P2 | `sell-house-before-foreclosure-delaware.html` | sell house before foreclosure Delaware | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 360 | P2 | `sell-house-during-divorce-south-dakota.html` | sell house during divorce South Dakota | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 361 | P2 | `sell-house-before-foreclosure-south-dakota.html` | sell house before foreclosure South Dakota | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 362 | P2 | `sell-house-during-divorce-north-dakota.html` | sell house during divorce North Dakota | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 363 | P2 | `sell-house-before-foreclosure-north-dakota.html` | sell house before foreclosure North Dakota | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 364 | P2 | `sell-house-during-divorce-alaska.html` | sell house during divorce Alaska | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 365 | P2 | `sell-house-before-foreclosure-alaska.html` | sell house before foreclosure Alaska | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 366 | P2 | `sell-house-during-divorce-vermont.html` | sell house during divorce Vermont | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 367 | P2 | `sell-house-before-foreclosure-vermont.html` | sell house before foreclosure Vermont | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 368 | P2 | `sell-house-during-divorce-wyoming.html` | sell house during divorce Wyoming | queue #3 (state × niche) | selling-house-during-divorce | todo |
+| 369 | P2 | `sell-house-before-foreclosure-wyoming.html` | sell house before foreclosure Wyoming | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 370 | P2 | `sell-house-before-foreclosure-arizona.html` | sell house before foreclosure Arizona | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
+| 371 | P2 | `sell-house-before-foreclosure-ohio.html` | sell house before foreclosure Ohio | queue #3 (state × niche) | stop-foreclosure-sell-house | todo |
