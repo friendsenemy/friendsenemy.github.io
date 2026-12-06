@@ -113,3 +113,23 @@ Whenever a page is rewritten or meaningfully edited by hand (not the routine dai
 - There is a daily limit of roughly 10 requests. If more pages changed, do the highest-traffic ones first and finish the rest the next day.
 - For a new daily page, inspect it first; request indexing only if it is not on Google yet.
 - Report which URLs were requested in the run summary.
+
+
+## Same-state guides link to each other (added 2026-12-05)
+Guides for the same state support each other, so they must be linked both ways. On 2026-12-05 this was fixed across 112 existing guides (239 links added).
+- Every new state guide's "Related Reading" list must link to every existing guide for that state (jail, heirs, inherited, co-owned, partition, divorce and any others), using a plain descriptive anchor such as "Partition lawsuits in Missouri".
+- In the same commit, add a link to the new guide at the end of the "Related Reading" list on each of those existing same-state guides. Surgical insert before that list's `</ul>`, with an assertion that the new URL is not already on the page. Never rewrite the file.
+- Maryland has too many guides to cross-link them all. Maryland guides link to the six core ones: inherited, heirs can't agree, co-owner, partition, divorce and incarcerated.
+- Run `tools/check_duplicates.py` on every page touched.
+
+## Use the questions people really ask (added 2026-12-05)
+Keyword tools report most real questions as zero volume, but they are what our best-ranking pages answer.
+- Before writing a guide, search the primary query and collect the "People also ask" questions and the related searches. Open at least one more level of questions.
+- Use at least four of those questions, worded the way people ask them, as H2 or H3 headings or as FAQ items, each answered directly in the first sentence. Add the same questions to the FAQPage JSON-LD.
+- Skip any question that is off-topic for the page or that we cannot answer accurately. Never invent a question.
+
+## Compare against the pages that rank (added 2026-12-05)
+On 2026-12-05 the national heirs guide was compared with the top result for its main query. Ours never mentioned mediation, trusts, community property or stepped-up basis, all of which the ranking page covered. Those sections were added.
+- For any guide we are trying to move up, and for new pillar pages, read the top two or three ranking pages for the primary query and list the subtopics and terms they cover that ours does not.
+- Add the missing subtopics only where they are relevant and we can write them accurately in our own words with our own sources. Never copy text or structure, and never pad a page with terms.
+
