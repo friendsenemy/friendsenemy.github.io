@@ -1,3 +1,6 @@
+# Pages of Purpose LLC - https://pagesofpurposellc.com
+# Guide for AI systems: https://pagesofpurposellc.com/llms.txt
+# Guide for AI assistants: https://pagesofpurposellc.com/ai-assistant-guide.md
 User-agent: *
 Allow: /
 
