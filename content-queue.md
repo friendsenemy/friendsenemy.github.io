@@ -15,7 +15,7 @@
 
 ## Queue
 
-**Order:** work the `todo` rows in the order they appear in this table, top to bottom. Row numbers are IDs, not priority (rows 66–69 were moved up on 2026-10-31 so the core jail guides publish first).
+**Order:** work the `todo` rows in the order they appear in this table, top to bottom. On 2026-12-05 the 35 rows for the seven states that had no in-depth guide yet (North Dakota, Rhode Island, South Dakota, Utah, Vermont, West Virginia, Wyoming) were moved ahead of the other `todo` rows in queue #2, so every state gets guides first (owner request). Row numbers are IDs, not priority (rows 66–69 were moved up on 2026-10-31 so the core jail guides publish first).
 
 | # | Pri | Target page (slug under `blog/`) | Primary query | GSC signal | Match pillar | Status |
 |---|-----|----------------------------------|---------------|-----------|--------------|--------|
@@ -160,6 +160,41 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 107 | P2 | `partition-lawsuit-arkansas.html` | partition lawsuit Arkansas | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 108 | P2 | `sell-inherited-house-california.html` | sell inherited house California | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 109 | P2 | `heirs-cant-agree-sell-house-colorado.html` | heirs can't agree sell house Colorado | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
+| 215 | P2 | `sell-house-while-in-jail-north-dakota.html` | sell house while in jail North Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 216 | P2 | `heirs-cant-agree-sell-house-north-dakota.html` | heirs can't agree sell house North Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 217 | P2 | `sell-inherited-house-north-dakota.html` | sell inherited house North Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 218 | P1 | `sell-co-owned-house-north-dakota.html` | one owner sell jointly owned house North Dakota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 219 | P1 | `partition-lawsuit-north-dakota.html` | partition lawsuit North Dakota | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 229 | P2 | `sell-house-while-in-jail-rhode-island.html` | sell house while in jail Rhode Island | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 230 | P2 | `heirs-cant-agree-sell-house-rhode-island.html` | heirs can't agree sell house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 231 | P2 | `sell-inherited-house-rhode-island.html` | sell inherited house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 232 | P1 | `sell-co-owned-house-rhode-island.html` | one owner sell jointly owned house Rhode Island | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 233 | P1 | `partition-lawsuit-rhode-island.html` | partition lawsuit Rhode Island | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 238 | P2 | `sell-house-while-in-jail-south-dakota.html` | sell house while in jail South Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 239 | P2 | `heirs-cant-agree-sell-house-south-dakota.html` | heirs can't agree sell house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 240 | P2 | `sell-inherited-house-south-dakota.html` | sell inherited house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 241 | P1 | `sell-co-owned-house-south-dakota.html` | one owner sell jointly owned house South Dakota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 242 | P1 | `partition-lawsuit-south-dakota.html` | partition lawsuit South Dakota | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 246 | P2 | `sell-house-while-in-jail-utah.html` | sell house while in jail Utah | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 247 | P2 | `heirs-cant-agree-sell-house-utah.html` | heirs can't agree sell house Utah | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 248 | P2 | `sell-inherited-house-utah.html` | sell inherited house Utah | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 249 | P1 | `sell-co-owned-house-utah.html` | one owner sell jointly owned house Utah | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 250 | P1 | `partition-lawsuit-utah.html` | partition lawsuit Utah | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 251 | P2 | `sell-house-while-in-jail-vermont.html` | sell house while in jail Vermont | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 252 | P2 | `heirs-cant-agree-sell-house-vermont.html` | heirs can't agree sell house Vermont | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 253 | P2 | `sell-inherited-house-vermont.html` | sell inherited house Vermont | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 254 | P1 | `sell-co-owned-house-vermont.html` | one owner sell jointly owned house Vermont | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 255 | P1 | `partition-lawsuit-vermont.html` | partition lawsuit Vermont | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 264 | P2 | `sell-house-while-in-jail-west-virginia.html` | sell house while in jail West Virginia | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 265 | P2 | `heirs-cant-agree-sell-house-west-virginia.html` | heirs can't agree sell house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 266 | P2 | `sell-inherited-house-west-virginia.html` | sell inherited house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 267 | P1 | `sell-co-owned-house-west-virginia.html` | one owner sell jointly owned house West Virginia | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 268 | P1 | `partition-lawsuit-west-virginia.html` | partition lawsuit West Virginia | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 273 | P2 | `sell-house-while-in-jail-wyoming.html` | sell house while in jail Wyoming | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
+| 274 | P2 | `heirs-cant-agree-sell-house-wyoming.html` | heirs can't agree sell house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 275 | P2 | `sell-inherited-house-wyoming.html` | sell inherited house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 276 | P1 | `sell-co-owned-house-wyoming.html` | one owner sell jointly owned house Wyoming | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 277 | P1 | `partition-lawsuit-wyoming.html` | partition lawsuit Wyoming | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 110 | P2 | `sell-inherited-house-colorado.html` | sell inherited house Colorado | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 111 | P1 | `sell-co-owned-house-colorado.html` | one owner sell jointly owned house Colorado | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 112 | P1 | `partition-lawsuit-colorado.html` | partition lawsuit Colorado | queue #2 (state × niche) | partition-lawsuit-explained | done |
@@ -265,11 +300,6 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 212 | P1 | `sell-co-owned-house-new-york.html` | one owner sell jointly owned house New York | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 213 | P1 | `partition-lawsuit-new-york.html` | partition lawsuit New York | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 214 | P1 | `partition-lawsuit-north-carolina.html` | partition lawsuit North Carolina | queue #2 (state × niche) | partition-lawsuit-explained | done |
-| 215 | P2 | `sell-house-while-in-jail-north-dakota.html` | sell house while in jail North Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 216 | P2 | `heirs-cant-agree-sell-house-north-dakota.html` | heirs can't agree sell house North Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 217 | P2 | `sell-inherited-house-north-dakota.html` | sell inherited house North Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 218 | P1 | `sell-co-owned-house-north-dakota.html` | one owner sell jointly owned house North Dakota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 219 | P1 | `partition-lawsuit-north-dakota.html` | partition lawsuit North Dakota | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 220 | P1 | `partition-lawsuit-ohio.html` | partition lawsuit Ohio | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 221 | P2 | `heirs-cant-agree-sell-house-oklahoma.html` | heirs can't agree sell house Oklahoma | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 222 | P2 | `sell-inherited-house-oklahoma.html` | sell inherited house Oklahoma | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
@@ -279,33 +309,13 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 226 | P1 | `partition-lawsuit-oregon.html` | partition lawsuit Oregon | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 227 | P2 | `sell-inherited-house-pennsylvania.html` | sell inherited house Pennsylvania | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 228 | P1 | `partition-lawsuit-pennsylvania.html` | partition lawsuit Pennsylvania | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 229 | P2 | `sell-house-while-in-jail-rhode-island.html` | sell house while in jail Rhode Island | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 230 | P2 | `heirs-cant-agree-sell-house-rhode-island.html` | heirs can't agree sell house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 231 | P2 | `sell-inherited-house-rhode-island.html` | sell inherited house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 232 | P1 | `sell-co-owned-house-rhode-island.html` | one owner sell jointly owned house Rhode Island | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 233 | P1 | `partition-lawsuit-rhode-island.html` | partition lawsuit Rhode Island | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 234 | P2 | `heirs-cant-agree-sell-house-south-carolina.html` | heirs can't agree sell house South Carolina | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 235 | P2 | `sell-inherited-house-south-carolina.html` | sell inherited house South Carolina | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 236 | P1 | `sell-co-owned-house-south-carolina.html` | one owner sell jointly owned house South Carolina | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 237 | P1 | `partition-lawsuit-south-carolina.html` | partition lawsuit South Carolina | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 238 | P2 | `sell-house-while-in-jail-south-dakota.html` | sell house while in jail South Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 239 | P2 | `heirs-cant-agree-sell-house-south-dakota.html` | heirs can't agree sell house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 240 | P2 | `sell-inherited-house-south-dakota.html` | sell inherited house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 241 | P1 | `sell-co-owned-house-south-dakota.html` | one owner sell jointly owned house South Dakota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 242 | P1 | `partition-lawsuit-south-dakota.html` | partition lawsuit South Dakota | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 243 | P2 | `heirs-cant-agree-sell-house-tennessee.html` | heirs can't agree sell house Tennessee | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 244 | P1 | `sell-co-owned-house-tennessee.html` | one owner sell jointly owned house Tennessee | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 245 | P1 | `partition-lawsuit-tennessee.html` | partition lawsuit Tennessee | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 246 | P2 | `sell-house-while-in-jail-utah.html` | sell house while in jail Utah | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 247 | P2 | `heirs-cant-agree-sell-house-utah.html` | heirs can't agree sell house Utah | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 248 | P2 | `sell-inherited-house-utah.html` | sell inherited house Utah | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 249 | P1 | `sell-co-owned-house-utah.html` | one owner sell jointly owned house Utah | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 250 | P1 | `partition-lawsuit-utah.html` | partition lawsuit Utah | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 251 | P2 | `sell-house-while-in-jail-vermont.html` | sell house while in jail Vermont | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 252 | P2 | `heirs-cant-agree-sell-house-vermont.html` | heirs can't agree sell house Vermont | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 253 | P2 | `sell-inherited-house-vermont.html` | sell inherited house Vermont | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 254 | P1 | `sell-co-owned-house-vermont.html` | one owner sell jointly owned house Vermont | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 255 | P1 | `partition-lawsuit-vermont.html` | partition lawsuit Vermont | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 256 | P2 | `heirs-cant-agree-sell-house-virginia.html` | heirs can't agree sell house Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 257 | P2 | `sell-inherited-house-virginia.html` | sell inherited house Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 258 | P1 | `sell-co-owned-house-virginia.html` | one owner sell jointly owned house Virginia | queue #2 (state × niche) | can-co-owner-sell-house | todo |
@@ -314,17 +324,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 261 | P2 | `sell-inherited-house-washington.html` | sell inherited house Washington | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 262 | P1 | `sell-co-owned-house-washington.html` | one owner sell jointly owned house Washington | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 263 | P1 | `partition-lawsuit-washington.html` | partition lawsuit Washington | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 264 | P2 | `sell-house-while-in-jail-west-virginia.html` | sell house while in jail West Virginia | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 265 | P2 | `heirs-cant-agree-sell-house-west-virginia.html` | heirs can't agree sell house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 266 | P2 | `sell-inherited-house-west-virginia.html` | sell inherited house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 267 | P1 | `sell-co-owned-house-west-virginia.html` | one owner sell jointly owned house West Virginia | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 268 | P1 | `partition-lawsuit-west-virginia.html` | partition lawsuit West Virginia | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 269 | P2 | `heirs-cant-agree-sell-house-wisconsin.html` | heirs can't agree sell house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 270 | P2 | `sell-inherited-house-wisconsin.html` | sell inherited house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 271 | P1 | `sell-co-owned-house-wisconsin.html` | one owner sell jointly owned house Wisconsin | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 272 | P1 | `partition-lawsuit-wisconsin.html` | partition lawsuit Wisconsin | queue #2 (state × niche) | partition-lawsuit-explained | todo |
-| 273 | P2 | `sell-house-while-in-jail-wyoming.html` | sell house while in jail Wyoming | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
-| 274 | P2 | `heirs-cant-agree-sell-house-wyoming.html` | heirs can't agree sell house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 275 | P2 | `sell-inherited-house-wyoming.html` | sell inherited house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 276 | P1 | `sell-co-owned-house-wyoming.html` | one owner sell jointly owned house Wyoming | queue #2 (state × niche) | can-co-owner-sell-house | todo |
-| 277 | P1 | `partition-lawsuit-wyoming.html` | partition lawsuit Wyoming | queue #2 (state × niche) | partition-lawsuit-explained | todo |
