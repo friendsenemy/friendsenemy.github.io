@@ -133,3 +133,9 @@ On 2026-12-05 the national heirs guide was compared with the top result for its 
 - For any guide we are trying to move up, and for new pillar pages, read the top two or three ranking pages for the primary query and list the subtopics and terms they cover that ours does not.
 - Add the missing subtopics only where they are relevant and we can write them accurately in our own words with our own sources. Never copy text or structure, and never pad a page with terms.
 
+## Share calculator box (owner rule, added 2026-12-09)
+The owner wants anyone asking about selling a share to see the likely price before they write in.
+- Every new guide about co-owned property, partial interests, partition, or heirs who can't agree must carry this box immediately before the mid-article form (`.inline-lead-form`) and immediately before the bottom `.cta-section`:
+  `<div class="callout pp-calc-cta"><p><strong>💵 Selling only your share? See the number first.</strong> Our <a href="/sell/share-calculator.html">share calculator</a> shows what a buyer would likely pay for your share, from your own numbers, in about a minute. Check it before you write to us.</p></div>`
+- Never state a percentage discount for a share (for example "20% to 40% less"). Say a share sells for a small part of its paper value and link to `/sell/share-calculator.html`.
+- The pricing math lives in one place, `/assets/share-calc.js` (the `CFG` line). Do not copy the formula into pages or change it without the owner's say-so.
