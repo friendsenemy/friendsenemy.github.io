@@ -312,7 +312,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 234 | P2 | `heirs-cant-agree-sell-house-south-carolina.html` | heirs can't agree sell house South Carolina | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 235 | P2 | `sell-inherited-house-south-carolina.html` | sell inherited house South Carolina | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 236 | P1 | `sell-co-owned-house-south-carolina.html` | one owner sell jointly owned house South Carolina | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 237 | P1 | `partition-lawsuit-south-carolina.html` | partition lawsuit South Carolina | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 237 | P1 | `partition-lawsuit-south-carolina.html` | partition lawsuit South Carolina | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 243 | P2 | `heirs-cant-agree-sell-house-tennessee.html` | heirs can't agree sell house Tennessee | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 244 | P1 | `sell-co-owned-house-tennessee.html` | one owner sell jointly owned house Tennessee | queue #2 (state × niche) | can-co-owner-sell-house | todo |
 | 245 | P1 | `partition-lawsuit-tennessee.html` | partition lawsuit Tennessee | queue #2 (state × niche) | partition-lawsuit-explained | todo |
