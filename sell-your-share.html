@@ -77,7 +77,7 @@
 .ys-read{max-width:var(--pp-measure)}
 .ys-hero{background:var(--pp-ink);color:#E8ECF3;padding:48px 0 56px}
 .ys-hero-grid{display:grid;gap:40px;align-items:start}
-@media(min-width:900px){.ys-hero-grid{grid-template-columns:1.1fr .9fr}}
+@media(min-width:900px){.ys-hero-grid{grid-template-columns:1fr 1fr}.ys-hero-grid>div:first-child{position:sticky;top:96px}}
 .ys-hook{color:var(--pp-gold);font-weight:700;margin:0 0 10px;font-size:1.0625rem}
 .ys-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid rgba(201,164,76,.55);border-radius:999px;background:rgba(201,164,76,.1);font-size:.95rem}
 .ys-dot{width:8px;height:8px;border-radius:50%;background:var(--pp-gold);flex:none}
@@ -339,7 +339,7 @@
     <p>&copy; 2026 Pages of Purpose LLC</p>
   </div>
 </footer>
-<script src="/assets/share-calc.js?v=1" defer></script>
+<script src="/assets/share-calc.js?v=2" defer></script>
 <script src="/assets/pop.js?v=2" defer></script>
 <script>
 (function(){
