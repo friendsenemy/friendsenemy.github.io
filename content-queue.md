@@ -173,7 +173,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 238 | P2 | `sell-house-while-in-jail-south-dakota.html` | sell house while in jail South Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 239 | P2 | `heirs-cant-agree-sell-house-south-dakota.html` | heirs can't agree sell house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 240 | P2 | `sell-inherited-house-south-dakota.html` | sell inherited house South Dakota | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 241 | P1 | `sell-co-owned-house-south-dakota.html` | one owner sell jointly owned house South Dakota | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 241 | P1 | `sell-co-owned-house-south-dakota.html` | one owner sell jointly owned house South Dakota | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 242 | P1 | `partition-lawsuit-south-dakota.html` | partition lawsuit South Dakota | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 246 | P2 | `sell-house-while-in-jail-utah.html` | sell house while in jail Utah | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 247 | P2 | `heirs-cant-agree-sell-house-utah.html` | heirs can't agree sell house Utah | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
