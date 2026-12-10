@@ -318,7 +318,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 245 | P1 | `partition-lawsuit-tennessee.html` | partition lawsuit Tennessee | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 256 | P2 | `heirs-cant-agree-sell-house-virginia.html` | heirs can't agree sell house Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 257 | P2 | `sell-inherited-house-virginia.html` | sell inherited house Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 258 | P1 | `sell-co-owned-house-virginia.html` | one owner sell jointly owned house Virginia | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 258 | P1 | `sell-co-owned-house-virginia.html` | one owner sell jointly owned house Virginia | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 259 | P1 | `partition-lawsuit-virginia.html` | partition lawsuit Virginia | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 260 | P2 | `heirs-cant-agree-sell-house-washington.html` | heirs can't agree sell house Washington | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 261 | P2 | `sell-inherited-house-washington.html` | sell inherited house Washington | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
