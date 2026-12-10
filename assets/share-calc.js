@@ -2,7 +2,7 @@
    One copy of the pricing math for the whole site: change the numbers in CFG and every page follows.
    Load with defer BEFORE /assets/pop.js so the lead form gets the lead-source fields. */
 (function(){
-  var CFG={valueFactor:0.5,lowPct:0.10,highPct:0.25,highPctHard:0.15,minOffer:500};
+  var CFG={valueFactor:0.5,lowPct:0.04,highPct:0.25,highPctHard:0.15,minOffer:500};
   var hosts=document.querySelectorAll('[data-share-calc]');
   if(!hosts.length)return;
 
@@ -25,6 +25,7 @@
   +'.sc .sc-result{margin-top:24px;border-top:2px solid var(--pp-gold,#C9A44C);padding-top:18px}'
   +'.sc .sc-cap{font-size:.9rem;color:var(--pp-muted,#566173);margin:0}'
   +'.sc .sc-big{font-family:var(--pp-display,Georgia,serif);font-size:2rem;font-weight:700;color:var(--pp-ink,#14213A);line-height:1.15;margin:2px 0 6px}'
+  +'.sc .sc-scale{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 12px}.sc .sc-scale>div{border-top:3px solid var(--pp-rule,#D5DBE3);padding-top:8px}.sc .sc-scale>div:last-child{border-top-color:var(--pp-gold,#C9A44C)}.sc .sc-scale b{display:block;font-size:1.1rem;color:var(--pp-ink,#14213A)}.sc .sc-scale span{display:block;font-size:.88rem;color:var(--pp-muted,#566173)}'
   +'.sc .sc-rows{margin:16px 0 6px;font-variant-numeric:tabular-nums}'
   +'.sc .sc-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--pp-rule,#D5DBE3)}'
   +'.sc .sc-row strong{white-space:nowrap;color:var(--pp-ink,#14213A);font-weight:600}'
@@ -45,7 +46,7 @@
   +'.pp-calc-cta{background:var(--pp-paper-2,#F3F5F8);border:1px solid var(--pp-rule,#D5DBE3);border-top:3px solid var(--pp-gold,#C9A44C);border-radius:8px;padding:16px 18px;margin:24px 0;color:var(--pp-text,#2B3445);text-align:left}'
   +'.pp-calc-cta p{margin:0}'
   +'.pp-calc-cta a{color:var(--pp-brass,#7A5C14);font-weight:700}'
-  +'@media(max-width:560px){.sc{padding:18px}.sc .sc-grid{grid-template-columns:1fr}.sc .sc-big{font-size:1.6rem}}';
+  +'@media(max-width:560px){.sc{padding:18px}.sc .sc-grid,.sc .sc-scale{grid-template-columns:1fr}.sc .sc-big{font-size:1.6rem}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
   var usd=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
@@ -78,15 +79,16 @@
       +'<label class="sc-check"><input type="checkbox" id="'+p+'court"><span>A court case is open (partition, foreclosure, probate dispute, divorce)</span></label>'
       +'<label class="sc-check"><input type="checkbox" id="'+p+'miss"><span>An owner has died with no estate opened, or an owner can’t be found</span></label>'
       +'<div class="sc-result" id="'+p+'result" hidden aria-live="polite">'
-        +'<div class="sc-cap">What we would likely pay for your share</div>'
+        +'<div class="sc-cap">Our offer for your share would fall between</div>'
         +'<div class="sc-big" id="'+p+'range"></div>'
+        +'<div class="sc-scale"><div><b id="'+p+'slo"></b><span>The low end: someone lives there, a court case is open, the title is messy, or the other owners won\u2019t cooperate.</span></div><div><b id="'+p+'shi"></b><span>The high end: clean title, nobody living there, and owners who will talk.</span></div></div>'
         +'<div class="sc-cap" id="'+p+'note"></div>'
         +'<div class="sc-rows">'
           +'<div class="sc-row"><span>Half of the property’s value<small>What a property with a problem like this realistically brings from an investor</small></span><strong id="'+p+'rhalf"></strong></div>'
           +'<div class="sc-row"><span>Minus what is owed (mortgage, taxes, liens)</span><strong id="'+p+'rdebt"></strong></div>'
           +'<div class="sc-row"><span>What is left for all the owners</span><strong id="'+p+'req"></strong></div>'
           +'<div class="sc-row"><span>Your share of that (<span id="'+p+'rpct"></span>)</span><strong id="'+p+'rmine"></strong></div>'
-          +'<div class="sc-row sc-tot"><span>What a buyer of one share pays (<span id="'+p+'rband"></span> of your share)</span><strong id="'+p+'roffer"></strong></div>'
+          +'<div class="sc-row sc-tot"><span>What a buyer of one share pays for it</span><strong id="'+p+'roffer"></strong></div>'
         +'</div>'
         +'<div class="sc-box"><div class="sc-p"><strong>Why the number is this low.</strong> It isn\u2019t a judgment of what the property means to you or your family. It is what a share is worth to an outside buyer, and here is what that buyer is taking on:</div>'
         +'<ul class="sc-why">'
@@ -150,14 +152,13 @@
       $('req').textContent=equity>0?usd(equity):'$0';
       $('rpct').textContent=pct;
       $('rmine').textContent=mine>0?usd(mine):'$0';
-      $('rband').textContent=Math.round(CFG.lowPct*100)+'% to '+Math.round(hi*100)+'%';
       var joint=(val-debts)*share;
       $('rjoint').textContent=joint>0?usd(r100(joint)):'very little, because the debts are close to the value';
       var ok=high>=CFG.minOffer;
       if(ok){
         var t=usd(low)+' to '+usd(high);
         $('range').textContent=t;$('roffer').textContent=t;$('est').value=t;
-        $('note').textContent=hard?'Because of what you ticked in step 4, expect the lower part of our usual range.':'Clean situations land toward the top. Anything we find in the title search moves it down.';
+        $('slo').textContent=usd(low);$('shi').textContent=usd(high);$('note').textContent=(hard?'Because of what you ticked in step 4, the top of the range is lower than usual. ':'')+'If the land records match the numbers you entered, our offer should fall inside this range. If we find a debt you didn\u2019t list, it will be lower.';
       }else{
         $('range').textContent='Probably no offer';$('roffer').textContent='$0';$('est').value='none';$('note').textContent='';
       }
