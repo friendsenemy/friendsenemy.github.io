@@ -323,7 +323,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 260 | P2 | `heirs-cant-agree-sell-house-washington.html` | heirs can't agree sell house Washington | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 261 | P2 | `sell-inherited-house-washington.html` | sell inherited house Washington | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 262 | P1 | `sell-co-owned-house-washington.html` | one owner sell jointly owned house Washington | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 263 | P1 | `partition-lawsuit-washington.html` | partition lawsuit Washington | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 263 | P1 | `partition-lawsuit-washington.html` | partition lawsuit Washington | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 269 | P2 | `heirs-cant-agree-sell-house-wisconsin.html` | heirs can't agree sell house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 270 | P2 | `sell-inherited-house-wisconsin.html` | sell inherited house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 271 | P1 | `sell-co-owned-house-wisconsin.html` | one owner sell jointly owned house Wisconsin | queue #2 (state × niche) | can-co-owner-sell-house | todo |
