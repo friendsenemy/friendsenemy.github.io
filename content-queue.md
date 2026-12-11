@@ -188,7 +188,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 264 | P2 | `sell-house-while-in-jail-west-virginia.html` | sell house while in jail West Virginia | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 265 | P2 | `heirs-cant-agree-sell-house-west-virginia.html` | heirs can't agree sell house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 266 | P2 | `sell-inherited-house-west-virginia.html` | sell inherited house West Virginia | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 267 | P1 | `sell-co-owned-house-west-virginia.html` | one owner sell jointly owned house West Virginia | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 267 | P1 | `sell-co-owned-house-west-virginia.html` | one owner sell jointly owned house West Virginia | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 268 | P1 | `partition-lawsuit-west-virginia.html` | partition lawsuit West Virginia | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 273 | P2 | `sell-house-while-in-jail-wyoming.html` | sell house while in jail Wyoming | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 274 | P2 | `heirs-cant-agree-sell-house-wyoming.html` | heirs can't agree sell house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
