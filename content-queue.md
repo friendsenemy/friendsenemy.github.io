@@ -195,7 +195,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 275 | P2 | `sell-inherited-house-wyoming.html` | sell inherited house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 276 | P1 | `sell-co-owned-house-wyoming.html` | one owner sell jointly owned house Wyoming | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 277 | P1 | `partition-lawsuit-wyoming.html` | partition lawsuit Wyoming | queue #2 (state × niche) | partition-lawsuit-explained | done |
-| 110 | P2 | `sell-inherited-house-colorado.html` | sell inherited house Colorado | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 110 | P2 | `sell-inherited-house-colorado.html` | sell inherited house Colorado | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 111 | P1 | `sell-co-owned-house-colorado.html` | one owner sell jointly owned house Colorado | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 112 | P1 | `partition-lawsuit-colorado.html` | partition lawsuit Colorado | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 113 | P2 | `heirs-cant-agree-sell-house-connecticut.html` | heirs can't agree sell house Connecticut | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
