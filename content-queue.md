@@ -327,7 +327,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 269 | P2 | `heirs-cant-agree-sell-house-wisconsin.html` | heirs can't agree sell house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 270 | P2 | `sell-inherited-house-wisconsin.html` | sell inherited house Wisconsin | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 271 | P1 | `sell-co-owned-house-wisconsin.html` | one owner sell jointly owned house Wisconsin | queue #2 (state × niche) | can-co-owner-sell-house | done |
-| 272 | P1 | `partition-lawsuit-wisconsin.html` | partition lawsuit Wisconsin | queue #2 (state × niche) | partition-lawsuit-explained | todo |
+| 272 | P1 | `partition-lawsuit-wisconsin.html` | partition lawsuit Wisconsin | queue #2 (state × niche) | partition-lawsuit-explained | done |
 
 ## Queue #3 — divorce and foreclosure by state
 
