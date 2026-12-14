@@ -193,7 +193,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 273 | P2 | `sell-house-while-in-jail-wyoming.html` | sell house while in jail Wyoming | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
 | 274 | P2 | `heirs-cant-agree-sell-house-wyoming.html` | heirs can't agree sell house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 275 | P2 | `sell-inherited-house-wyoming.html` | sell inherited house Wyoming | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
-| 276 | P1 | `sell-co-owned-house-wyoming.html` | one owner sell jointly owned house Wyoming | queue #2 (state × niche) | can-co-owner-sell-house | todo |
+| 276 | P1 | `sell-co-owned-house-wyoming.html` | one owner sell jointly owned house Wyoming | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 277 | P1 | `partition-lawsuit-wyoming.html` | partition lawsuit Wyoming | queue #2 (state × niche) | partition-lawsuit-explained | todo |
 | 110 | P2 | `sell-inherited-house-colorado.html` | sell inherited house Colorado | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 111 | P1 | `sell-co-owned-house-colorado.html` | one owner sell jointly owned house Colorado | queue #2 (state × niche) | can-co-owner-sell-house | done |
