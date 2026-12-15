@@ -406,6 +406,22 @@
             </select>
           </div>
           <div class="sl-field">
+            <label for="f-sell">What are you looking to sell?</label>
+            <select id="f-sell" name="selling" required>
+              <option value="">Choose one</option>
+              <option>The whole property</option>
+              <option>Only my share of it</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div class="sl-field sl-sharebox" data-sharebox hidden>
+            <p style="margin:0 0 10px;padding:12px 14px;background:var(--pp-paper-2);border-top:3px solid var(--pp-gold);border-radius:8px;color:var(--pp-text)"><strong>A share sells for far less than your fraction of the property.</strong> Before you send this, use our <a href="/sell/share-calculator.html" target="_blank" rel="noopener">share calculator</a> (opens in a new tab). It shows the range we would pay for your share, from your own numbers, and why. It takes about a minute.</p>
+            <div class="sl-check">
+              <input type="checkbox" id="f-shareack" name="saw_share_calculator" value="yes" disabled>
+              <label for="f-shareack">I've seen the range the calculator shows for a share, and I'd still like a review.</label>
+            </div>
+          </div>
+          <div class="sl-field">
             <label for="f-occ">Who lives in the house right now?</label>
             <select id="f-occ" name="occupancy" required>
               <option value="">Choose one</option>
@@ -655,7 +671,7 @@
 
 
 <script src="/assets/pop.js?v=2" defer></script>
-<script src="/assets/sell-review.js?v=2" defer></script>
+<script src="/assets/sell-review.js?v=3" defer></script>
 <script src="/assets/consent.js?v=3" defer></script>
 </body>
 </html>
