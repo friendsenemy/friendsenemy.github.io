@@ -244,3 +244,27 @@
   btnBack.addEventListener('click', function () { clearErr(); go(cur - 1, true); });
   go(0, false);
 })();
+
+/* Share sellers must see the share calculator's range before they send the form (owner rule, 2026-12-15). */
+(function () {
+  var form = document.getElementById('sl-form');
+  if (!form) return;
+  var sel = document.getElementById('f-sell'), box = form.querySelector('[data-sharebox]'), ack = document.getElementById('f-shareack');
+  var err = form.querySelector('.sl-error');
+  if (!sel || !box || !ack) return;
+  function isShare() { return /^Only my share/.test(sel.value || ''); }
+  function sync() { var on = isShare(); box.hidden = !on; ack.disabled = !on; if (!on) ack.checked = false; }
+  function blocked() { return isShare() && !ack.checked && !sel.closest('[hidden]') && sel.offsetParent !== null; }
+  function stop(e) {
+    if (!blocked()) return;
+    e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+    if (err) { err.textContent = 'Please open the share calculator, then tick the box to say you have seen the range.'; err.hidden = false; }
+    ack.focus();
+  }
+  sel.addEventListener('change', sync);
+  /* capture phase on the form, so this runs before the form's own Continue and submit handlers */
+  form.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('.sl-next'); if (b) stop(e); }, true);
+  form.addEventListener('submit', function (e) { if (isShare() && !ack.checked) stop(e); }, true);
+  sync(); setTimeout(sync, 0);
+})();
+
