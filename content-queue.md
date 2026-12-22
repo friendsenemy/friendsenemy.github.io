@@ -167,7 +167,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 219 | P1 | `partition-lawsuit-north-dakota.html` | partition lawsuit North Dakota | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 229 | P2 | `sell-house-while-in-jail-rhode-island.html` | sell house while in jail Rhode Island | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | done |
 | 230 | P2 | `heirs-cant-agree-sell-house-rhode-island.html` | heirs can't agree sell house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
-| 231 | P2 | `sell-inherited-house-rhode-island.html` | sell inherited house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 231 | P2 | `sell-inherited-house-rhode-island.html` | sell inherited house Rhode Island | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 232 | P1 | `sell-co-owned-house-rhode-island.html` | one owner sell jointly owned house Rhode Island | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 233 | P1 | `partition-lawsuit-rhode-island.html` | partition lawsuit Rhode Island | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 238 | P2 | `sell-house-while-in-jail-south-dakota.html` | sell house while in jail South Dakota | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | todo |
