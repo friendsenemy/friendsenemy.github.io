@@ -263,7 +263,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 175 | P2 | `sell-inherited-house-mississippi.html` | sell inherited house Mississippi | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 176 | P1 | `sell-co-owned-house-mississippi.html` | one owner sell jointly owned house Mississippi | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 177 | P1 | `partition-lawsuit-mississippi.html` | partition lawsuit Mississippi | queue #2 (state × niche) | partition-lawsuit-explained | done |
-| 178 | P2 | `heirs-cant-agree-sell-house-missouri.html` | heirs can't agree sell house Missouri | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 178 | P2 | `heirs-cant-agree-sell-house-missouri.html` | heirs can't agree sell house Missouri | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 179 | P2 | `sell-inherited-house-missouri.html` | sell inherited house Missouri | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
 | 180 | P1 | `sell-co-owned-house-missouri.html` | one owner sell jointly owned house Missouri | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 181 | P1 | `partition-lawsuit-missouri.html` | partition lawsuit Missouri | queue #2 (state × niche) | partition-lawsuit-explained | done |
