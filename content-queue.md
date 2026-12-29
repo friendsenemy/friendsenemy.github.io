@@ -274,7 +274,7 @@ Built 2026-11-17 when queue #1 ran out. One row per state × niche (jail, heirs 
 | 186 | P1 | `partition-lawsuit-montana.html` | partition lawsuit Montana | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 187 | P2 | `sell-house-while-in-jail-nebraska.html` | sell house while in jail Nebraska | queue #2 (state × niche) | can-you-sell-house-while-incarcerated | done |
 | 188 | P2 | `heirs-cant-agree-sell-house-nebraska.html` | heirs can't agree sell house Nebraska | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
-| 189 | P2 | `sell-inherited-house-nebraska.html` | sell inherited house Nebraska | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
+| 189 | P2 | `sell-inherited-house-nebraska.html` | sell inherited house Nebraska | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | done |
 | 190 | P1 | `sell-co-owned-house-nebraska.html` | one owner sell jointly owned house Nebraska | queue #2 (state × niche) | can-co-owner-sell-house | done |
 | 191 | P1 | `partition-lawsuit-nebraska.html` | partition lawsuit Nebraska | queue #2 (state × niche) | partition-lawsuit-explained | done |
 | 192 | P2 | `heirs-cant-agree-sell-house-nevada.html` | heirs can't agree sell house Nevada | queue #2 (state × niche) | heirs-cant-agree-sell-inherited-house | todo |
